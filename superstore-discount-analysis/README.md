@@ -41,5 +41,5 @@ Power BI dashboard development · DAX · Profitability & discount analysis · Ro
 | `data/` | Sample Superstore dataset |
 | `images/` | Dashboard screenshots |
  
-📄 **[Read the full case study](superstore-discount-analysis/Case study for Sample Superstore.pdf)**
+📄 **[Read the full case study](Case_Study.pdf)**
  
