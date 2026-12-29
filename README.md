@@ -10,7 +10,7 @@ Data analyst specializing in **Power BI, SQL and data analysis**, with a B.S. in
  
 | Project | Key Result | Tools |
 |---|---|---|
-| [Superstore Discount Analysis](./superstore-discount-analysis) | Found $135.4K in profit losses from heavy discounts, mostly in two states, and recommended a discount cap | Power BI, DAX, Power Query |
+| [Superstore Discount Analysis](./superstore-discount-analysis) | Found $135.4K in profit losses from heavy discounts, mostly in two states, and recommended a discount cap | Power BI, Profitability analysis, Actionable recommendations |
 *More projects coming soon.*
  
 ---
