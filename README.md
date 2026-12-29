@@ -25,6 +25,5 @@ These projects use public practice datasets and realistic business scenarios to 
  
 - **Email:** mike.the.thomas10@gmail.com
 - **LinkedIn:** [[My LinkedIn](https://www.linkedin.com/in/michael-thomas-484054381/)]
-- **Upwork / Fiverr:** [your profile URL]
-- **Portfolio website:** [your website URL]
+- **Portfolio website:** [[Check Out My Website!]](https://m-thomas0129.github.io/)
  
