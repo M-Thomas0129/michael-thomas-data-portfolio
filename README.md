@@ -24,6 +24,6 @@ These projects use public practice datasets and realistic business scenarios to 
 ## Contact
  
 - **Email:** mike.the.thomas10@gmail.com
-- **LinkedIn:** [[My LinkedIn](https://www.linkedin.com/in/michael-thomas-484054381/)]
+- **LinkedIn:** [[Check Out My LinkedIn](https://www.linkedin.com/in/michael-thomas-484054381/)]
 - **Portfolio website:** [[Check Out My Website!]](https://m-thomas0129.github.io/)
  
