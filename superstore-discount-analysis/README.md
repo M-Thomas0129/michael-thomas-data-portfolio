@@ -35,10 +35,11 @@ Superstore's sales grew from 2014 to 2017, but leadership believed profit wasn't
 Power BI dashboard development · DAX · Profitability & discount analysis · Root-cause analysis · Data storytelling · Business recommendations
  
 ## Files
-| Folder | Contents |
+| File Name | Contents |
 |---|---|
-| `dashboard/` | Power BI file (`.pbix`), which opens in free Power BI Desktop |
-| `data/` | Sample Superstore dataset |
+| SalesAnalysisDashBoard | Power BI file (`.pbix`), which opens in free Power BI Desktop |
+| Sample-Superstore | Sample Superstore dataset (`.xlsx`) which opens an Excel file|
+| Case_Study | The Case Study PDF file|
 | `images/` | Dashboard screenshots |
  
 📄 **[Read the full case study](Case_Study.pdf)**
