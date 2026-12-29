@@ -4,7 +4,9 @@
  
 A Power BI analysis finding where a retail business loses money and what to do about it.
  
-![Profit dashboard](images/profit_page.png)
+![Profit dashboard](images/Profit_page.png)
+ 
+![Central region dashboard](images/Central_page.png)
  
 ---
  
