@@ -37,9 +37,9 @@ Power BI dashboard development · DAX · Profitability & discount analysis · Ro
 ## Files
 | File Name | Contents |
 |---|---|
-| SalesAnalysisDashBoard | Power BI file (`.pbix`), which opens in free Power BI Desktop |
-| Sample-Superstore | Sample Superstore dataset (`.xlsx`) which opens an Excel file|
-| Case_Study | The Case Study PDF file|
+| [SalesAnalysisDashboard.pbix](SalesAnalysisDashboard.pbix) | Power BI file, which opens in free Power BI Desktop |
+| [Sample-Superstore.xlsx](Sample-Superstore.xlsx) | Sample Superstore dataset (Excel) |
+| [Case_Study.pdf](Case_Study.pdf) | The full case study |
 | `images/` | Dashboard screenshots |
  
 📄 **[Read the full case study](Case_Study.pdf)**
