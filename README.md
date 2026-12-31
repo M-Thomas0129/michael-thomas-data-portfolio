@@ -2,7 +2,7 @@
  
 Data analyst specializing in **Power BI, SQL and data analysis**, with a B.S. in Information Systems from UMBC. I turn raw business data into clear findings and practical recommendations. I'm currently available for freelance projects.
  
-**Skills:** Power BI · Data Cleaning · DAX · SQL · PL/SQL · MySQL · Oracle · Database Design (EER) · Python
+**Skills:** Power BI · Power Query · Data Cleaning · DAX · SQL · PL/SQL · MySQL · Oracle · Database Design (EER) · Python
  
 ---
  
