@@ -32,7 +32,7 @@ Superstore's sales grew from 2014 to 2017, but leadership believed profit wasn't
 ---
  
 ## Skills
-Power BI dashboard development · DAX · Profitability & discount analysis · Root-cause analysis · Data storytelling · Business recommendations
+Power BI dashboard development · Power Query · DAX · Profitability & discount analysis · Root-cause analysis · Data storytelling · Business recommendations
  
 ## Files
 | File Name | Contents |
